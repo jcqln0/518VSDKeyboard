@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Reflective Keyboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-heading">
+      <h1>Value-Sensitive Keyboard for Reflective Communication</h1>
+      <p>CSE 518 | Jacqueline Louie </p>
+  </div>
+  <!-- Scenario picker (outside the "phone" so it doesn't look like part of the chat app) -->
+  <div class="scenario-bar">
+    <label for="scenario-select">Scenario</label>
+    <select id="scenario-select"></select>
+    <button id="debug-toggle" class="debug-toggle" type="button">Show scores</button>
+  </div>
+
+  <div class="stage">
+  <div class="phone">
+    <!-- Chat header: back button, contact avatar + name -->
+    <header class="chat-header">
+      <button class="back-btn" aria-label="Back">&#8249;</button>
+      <div class="contact">
+        <div class="avatar" id="contact-avatar"></div>
+        <div class="contact-name" id="contact-name"></div>
+      </div>
+      <div class="header-spacer"></div>
+    </header>
+
+    <!-- Message thread -->
+    <main class="thread" id="thread" aria-live="polite"></main>
+
+    <!-- Reflective question banner (shown by the detectors later; hidden for now) -->
+    <div class="reflect-banner" id="reflect-banner" hidden>
+      <span class="reflect-text" id="reflect-text"></span>
+      <button class="reflect-close" id="reflect-close" aria-label="Dismiss question">&times;</button>
+    </div>
+
+    <!-- Composer: text box + send button -->
+    <footer class="composer">
+      <button class="plus-btn" aria-label="More">+</button>
+      <div class="input-wrap">
+        <!-- inputmode="none" stops a real phone's own keyboard from opening, so the on-screen one is used -->
+        <textarea id="message-input" rows="1" placeholder="iMessage" inputmode="none"></textarea>
+        <button class="send-btn" id="send-btn" aria-label="Send" disabled>&#8593;</button>
+      </div>
+    </footer>
+
+    <!-- On-screen (soft) keyboard, built by src/keyboard.js -->
+    <div class="keyboard" id="keyboard">
+      <div class="suggestions" id="suggestions"></div>
+      <div class="keys" id="keys"></div>
+    </div>
+  </div>
+
+  <!-- Debug panel: live detector scores (for demos, screenshots and the evaluation) -->
+  <aside class="debug-panel" id="debug-panel" hidden>
+    <h2>Detector scores</h2>
+    <div id="debug-content"></div>
+    <button id="download-log" type="button">Download session log</button>
+  </aside>
+  </div>
+
+  <script src="vendor/vader.js"></script>
+  <script src="src/scenarios.js"></script>
+  <script src="src/keyboard.js"></script>
+  <script src="src/typing.js"></script>
+  <script src="src/detectors.js"></script>
+  <script src="src/questions.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

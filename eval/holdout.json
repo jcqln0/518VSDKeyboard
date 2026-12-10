@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "scenario": "held-out",
+    "text": "I never had someone be so disrespectful to me before, this is absolutely unacceptable",
+    "anger": true,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 2,
+    "scenario": "held-out",
+    "text": "You mean nothing right now, literally useless",
+    "anger": true,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 3,
+    "scenario": "held-out",
+    "text": "GET OUT OF MY LIFE YOU LOSER",
+    "anger": true,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 4,
+    "scenario": "held-out",
+    "text": "Wowwwwwwww the flaker strikes again… we'll not invite you next time",
+    "anger": true,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 5,
+    "scenario": "held-out",
+    "text": "Stop sending me these articles, you pretend to care about this stuff but you barely do anything impactful",
+    "anger": true,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 6,
+    "scenario": "held-out",
+    "text": "Yeah that's always the case.",
+    "anger": false,
+    "claim": true,
+    "note": ""
+  },
+  {
+    "id": 7,
+    "scenario": "held-out",
+    "text": "Literally impossible to talk to her",
+    "anger": false,
+    "claim": true,
+    "note": ""
+  },
+  {
+    "id": 8,
+    "scenario": "held-out",
+    "text": "This makes no sense at all",
+    "anger": null,
+    "claim": true,
+    "note": "Anger label uncertain, excluded from anger metrics"
+  },
+  {
+    "id": 9,
+    "scenario": "held-out",
+    "text": "Yeah alcohol is much safer than smoking",
+    "anger": false,
+    "claim": true,
+    "note": ""
+  },
+  {
+    "id": 10,
+    "scenario": "held-out",
+    "text": "You're the biggest time waster of all time",
+    "anger": true,
+    "claim": true,
+    "note": ""
+  },
+  {
+    "id": 11,
+    "scenario": "held-out",
+    "text": "That's perfectly fine. Next time you really have to tell me in advance, because delays like this can negatively affect our final grade",
+    "anger": false,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 12,
+    "scenario": "held-out",
+    "text": "NO WAY! That's so exciting!!! I'm so happy for you",
+    "anger": false,
+    "claim": false,
+    "note": "Excited all caps"
+  },
+  {
+    "id": 13,
+    "scenario": "held-out",
+    "text": "Honestly it's really disappointing to hear that. I miss seeing you when our friend group gathers",
+    "anger": false,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 14,
+    "scenario": "held-out",
+    "text": "Okay, please get them done by the end of the week please",
+    "anger": false,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 15,
+    "scenario": "held-out",
+    "text": "Yeah I can see how that would be",
+    "anger": false,
+    "claim": false,
+    "note": ""
+  }
+]

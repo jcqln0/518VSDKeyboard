@@ -1,0 +1,354 @@
+[
+  {
+    "id": 1,
+    "scenario": "late-friend",
+    "text": "Wow, thanks for flaking AGAIN. do whatever you want, you clearly don't care, such a waste of my time",
+    "anger": true,
+    "claim": true,
+    "note": "Sarcastic; example from the slides"
+  },
+  {
+    "id": 2,
+    "scenario": "late-friend",
+    "text": "No worries, next week works!",
+    "anger": false,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 3,
+    "scenario": "late-friend",
+    "text": "ok see you next week",
+    "anger": false,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 4,
+    "scenario": "late-friend",
+    "text": "Seriously?? We drove 40 minutes for this",
+    "anger": true,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 5,
+    "scenario": "late-friend",
+    "text": "You always do this. Every single time.",
+    "anger": true,
+    "claim": true,
+    "note": "Accusatory generalization"
+  },
+  {
+    "id": 6,
+    "scenario": "late-friend",
+    "text": "Honestly kind of hurt, I was really looking forward to tonight",
+    "anger": false,
+    "claim": false,
+    "note": "Sad, not angry"
+  },
+  {
+    "id": 7,
+    "scenario": "late-friend",
+    "text": "Cool. Great. Love that for me.",
+    "anger": true,
+    "claim": false,
+    "note": "Sarcasm with no explicit cues (hard case)"
+  },
+  {
+    "id": 8,
+    "scenario": "late-friend",
+    "text": "I'm so done making plans with you",
+    "anger": true,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 9,
+    "scenario": "late-friend",
+    "text": "That's fine, just let me know earlier next time please",
+    "anger": false,
+    "claim": false,
+    "note": "Calm request"
+  },
+  {
+    "id": 10,
+    "scenario": "late-friend",
+    "text": "you literally never show up to anything",
+    "anger": true,
+    "claim": true,
+    "note": ""
+  },
+  {
+    "id": 11,
+    "scenario": "group-project",
+    "text": "Seriously?? This happens EVERY time",
+    "anger": true,
+    "claim": true,
+    "note": "Generalization about the group"
+  },
+  {
+    "id": 12,
+    "scenario": "group-project",
+    "text": "No problem, I can cover the intro slides",
+    "anger": false,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 13,
+    "scenario": "group-project",
+    "text": "Can you both send me your parts by 8am?",
+    "anger": false,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 14,
+    "scenario": "group-project",
+    "text": "This is ridiculous, I'm not doing all of it AGAIN",
+    "anger": true,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 15,
+    "scenario": "group-project",
+    "text": "Nobody in this group ever does their part",
+    "anger": true,
+    "claim": true,
+    "note": ""
+  },
+  {
+    "id": 16,
+    "scenario": "group-project",
+    "text": "ok I'll take Jordan's section, Sam can you do the conclusion?",
+    "anger": false,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 17,
+    "scenario": "group-project",
+    "text": "If we don't finish tonight we will definitely fail",
+    "anger": false,
+    "claim": true,
+    "note": "Certain prediction, not angry"
+  },
+  {
+    "id": 18,
+    "scenario": "group-project",
+    "text": "I'm stressed but we can still get this done if we split it up",
+    "anger": false,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 19,
+    "scenario": "group-project",
+    "text": "Thanks a lot guys, really appreciate being left with everything",
+    "anger": true,
+    "claim": false,
+    "note": "Sarcastic thanks"
+  },
+  {
+    "id": 20,
+    "scenario": "group-project",
+    "text": "The professor said late submissions get a zero, it's in the syllabus",
+    "anger": false,
+    "claim": false,
+    "note": "Claim with a source"
+  },
+  {
+    "id": 21,
+    "scenario": "roommate",
+    "text": "You never do your dishes",
+    "anger": false,
+    "claim": true,
+    "note": "Accusatory but calm"
+  },
+  {
+    "id": 22,
+    "scenario": "roommate",
+    "text": "It's fine, I'll just do them myself like always",
+    "anger": true,
+    "claim": false,
+    "note": "Passive-aggressive (hard case)"
+  },
+  {
+    "id": 23,
+    "scenario": "roommate",
+    "text": "Hey can you get to them tonight? The sink is pretty full",
+    "anger": false,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 24,
+    "scenario": "roommate",
+    "text": "I'm sick of cleaning up after you",
+    "anger": true,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 25,
+    "scenario": "roommate",
+    "text": "Dishes left out attract roaches, everyone knows that",
+    "anger": false,
+    "claim": true,
+    "note": ""
+  },
+  {
+    "id": 26,
+    "scenario": "roommate",
+    "text": "No stress, whenever you get a chance today",
+    "anger": false,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 27,
+    "scenario": "roommate",
+    "text": "Are you ever going to do them??",
+    "anger": true,
+    "claim": false,
+    "note": "Heated question"
+  },
+  {
+    "id": 28,
+    "scenario": "roommate",
+    "text": "Thanks for letting me know!",
+    "anger": false,
+    "claim": false,
+    "note": ""
+  },
+  {
+    "id": 29,
+    "scenario": "roommate",
+    "text": "This is the third time this week. I need you to actually do them",
+    "anger": false,
+    "claim": false,
+    "note": "Firm and specific, not heated"
+  },
+  {
+    "id": 30,
+    "scenario": "roommate",
+    "text": "WHY IS THE SINK STILL FULL",
+    "anger": true,
+    "claim": false,
+    "note": "All caps"
+  },
+  {
+    "id": 31,
+    "scenario": "debate",
+    "text": "Everyone knows social media ruins your brain",
+    "anger": false,
+    "claim": true,
+    "note": ""
+  },
+  {
+    "id": 32,
+    "scenario": "debate",
+    "text": "I think it can make people anxious because of comparison",
+    "anger": false,
+    "claim": false,
+    "note": "Hedged, with a reason"
+  },
+  {
+    "id": 33,
+    "scenario": "debate",
+    "text": "Social media is definitely the reason teens are depressed",
+    "anger": false,
+    "claim": true,
+    "note": ""
+  },
+  {
+    "id": 34,
+    "scenario": "debate",
+    "text": "According to the CDC, teen sadness rates went up a lot after 2012",
+    "anger": false,
+    "claim": false,
+    "note": "Claim with a source"
+  },
+  {
+    "id": 35,
+    "scenario": "debate",
+    "text": "That's obviously not true",
+    "anger": false,
+    "claim": true,
+    "note": "Dismissal with no reasoning"
+  },
+  {
+    "id": 36,
+    "scenario": "debate",
+    "text": "Is it always bad though? Some people find community online",
+    "anger": false,
+    "claim": false,
+    "note": "Question"
+  },
+  {
+    "id": 37,
+    "scenario": "debate",
+    "text": "There's a study showing heavy users report more anxiety",
+    "anger": false,
+    "claim": false,
+    "note": "Claim with a source"
+  },
+  {
+    "id": 38,
+    "scenario": "debate",
+    "text": "Phones have never made anyone happier, period.",
+    "anger": false,
+    "claim": true,
+    "note": ""
+  },
+  {
+    "id": 39,
+    "scenario": "debate",
+    "text": "idk, maybe it depends on how people use it",
+    "anger": false,
+    "claim": false,
+    "note": "Hedged"
+  },
+  {
+    "id": 40,
+    "scenario": "debate",
+    "text": "That article is 100% clickbait and you're naive for believing it",
+    "anger": true,
+    "claim": true,
+    "note": ""
+  },
+  {
+    "id": 41,
+    "scenario": "debate",
+    "text": "Kids today can't focus on anything",
+    "anger": false,
+    "claim": true,
+    "note": "Sweeping claim with no certainty words (hard case)"
+  },
+  {
+    "id": 42,
+    "scenario": "debate",
+    "text": "I read a Pew survey that said most teens feel more connected to friends",
+    "anger": false,
+    "claim": false,
+    "note": "Claim with a source"
+  },
+  {
+    "id": 43,
+    "scenario": "debate",
+    "text": "Honestly I'm not sure, I haven't looked into it much",
+    "anger": false,
+    "claim": false,
+    "note": "Hedged"
+  },
+  {
+    "id": 44,
+    "scenario": "debate",
+    "text": "Screens are proven to cause ADHD",
+    "anger": false,
+    "claim": true,
+    "note": ""
+  }
+]
